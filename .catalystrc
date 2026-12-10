@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "103948000000110013",
+      "name": "IdeaBoardAI",
+      "domain": {
+        "id": "50048007308",
+        "name": "ideaboardai-60095496129.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "60095496129",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}

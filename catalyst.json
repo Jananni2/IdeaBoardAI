@@ -1,0 +1,15 @@
+{
+  "client": {
+    "source": "client",
+    "plugin": "zcatalyst-cli-plugin-react"
+  },
+  "functions": {
+    "targets": [
+      "IdeaBoard"
+    ],
+    "ignore": [
+      ".output"
+    ],
+    "source": "functions"
+  }
+}
